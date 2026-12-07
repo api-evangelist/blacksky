@@ -89,11 +89,48 @@ Everything profiled for BlackSky is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [blacksky-mcp.yml](https://apis.io/servers/blacksky/blacksky-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Blacksky Agentic Access](https://apis.io/agentic-access/blacksky/blacksky-agentic-access/)
+- [BlackSky Agentic Access](https://apis.io/agentic-access/blacksky/blacksky-agentic-access/)
+
+#### JSON Schema (45)
+
+The data models the API reads and writes.
+
+- [AcquisitionDateExtensionRequest](https://apis.io/schemas/blacksky/blacksky-acquisition-date-extension-request/)
+- [AcquisitionDateExtensionResponse](https://apis.io/schemas/blacksky/blacksky-acquisition-date-extension-response/)
+- [areaJobPrice](https://apis.io/schemas/blacksky/blacksky-area-job-price/)
+- [BudgetResponse](https://apis.io/schemas/blacksky/blacksky-budget-response/)
+- [BudgetSettingsResponse](https://apis.io/schemas/blacksky/blacksky-budget-settings-response/)
+- [BudgetUsageResponse](https://apis.io/schemas/blacksky/blacksky-budget-usage-response/)
+- [CollectionFullAggregate](https://apis.io/schemas/blacksky/blacksky-collection-full-aggregate/)
+- [CreateGeometryRequest](https://apis.io/schemas/blacksky/blacksky-create-geometry-request/)
+- [CreateV2OrderRequest](https://apis.io/schemas/blacksky/blacksky-create-v2-order-request/)
+- [CreateV2OrderResponse](https://apis.io/schemas/blacksky/blacksky-create-v2-order-response/)
+- [DataProductAggregate](https://apis.io/schemas/blacksky/blacksky-data-product-aggregate/)
+- [EstimateV2OrderResponse](https://apis.io/schemas/blacksky/blacksky-estimate-v2-order-response/)
+- [EulaDocumentPatchRequest](https://apis.io/schemas/blacksky/blacksky-eula-document-patch-request/)
+- [EulaDocumentResponse](https://apis.io/schemas/blacksky/blacksky-eula-document-response/)
+- [EulaResponse](https://apis.io/schemas/blacksky/blacksky-eula-response/)
+- [execute](https://apis.io/schemas/blacksky/blacksky-execute/)
+- [FeasibilityRequirementsResponse](https://apis.io/schemas/blacksky/blacksky-feasibility-requirements-response/)
+- [GeometryResponse](https://apis.io/schemas/blacksky/blacksky-geometry-response/)
+- [inputs](https://apis.io/schemas/blacksky/blacksky-inputs/)
+- [Item](https://apis.io/schemas/blacksky/blacksky-item/)
+- [ItemCollection](https://apis.io/schemas/blacksky/blacksky-item-collection/)
+- [JobPricinginputs](https://apis.io/schemas/blacksky/blacksky-job-pricinginputs/)
+- [LandingPage](https://apis.io/schemas/blacksky/blacksky-landing-page/)
+- [ListTaskingOrderOpportunitiesV2Response](https://apis.io/schemas/blacksky/blacksky-list-tasking-order-opportunities-v2-response/)
+- [OrderPatchRequest](https://apis.io/schemas/blacksky/blacksky-order-patch-request/)
+- …and 20 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -111,14 +148,20 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Blacksky Authentication](https://apis.io/security/blacksky/blacksky-authentication/)
-- [Blacksky Domain Security](https://apis.io/security/blacksky/blacksky-domain-security/)
+- [BlackSky Authentication](https://apis.io/security/blacksky/blacksky-authentication/)
+- [BlackSky Domain Security](https://apis.io/security/blacksky/blacksky-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Blacksky Scopes](https://apis.io/scopes/blacksky/blacksky-scopes/)
+- [BlackSky Scopes](https://apis.io/scopes/blacksky/blacksky-scopes/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [BlackSky Rate Limits](https://apis.io/rate-limits/blacksky/blacksky-rate-limits/)
 
 ## Where to find this API
 
@@ -134,25 +177,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.4** — developing · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 42.3** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 54.4 |
-| Contract governance | 79.1 |
+| Contract quality | 57.5 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 42.9 |
 | Access clarity | 34.2 |
 
-**Agent readiness 43.4** — agent-ready (gated down from agent-native)
+**Agent readiness 37.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
@@ -168,6 +211,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
